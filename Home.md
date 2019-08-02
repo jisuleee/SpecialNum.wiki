@@ -3,7 +3,9 @@
 
 ### 1.완전수
 
-'''
+>인용문입니다
+
+```
 import java.io.*;
 
 public class perfectnum {
@@ -43,9 +45,7 @@ public class perfectnum {
 											
 	}
 
-}
-
-'''
+} ```
 
 
 
